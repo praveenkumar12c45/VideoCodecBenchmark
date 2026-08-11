@@ -1,0 +1,1 @@
+Generated comparison charts (PNG) land here after clicking 'Generate Graphs' (auto-generated, safe to clear).
